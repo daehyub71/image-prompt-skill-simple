@@ -1,0 +1,9 @@
+# LangGraph only (no LLM required)
+langgraph
+
+# MCP Server for Claude Desktop
+mcp
+
+# CLI
+click
+rich
